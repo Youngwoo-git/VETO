@@ -35,10 +35,10 @@ Supervised fine-tuning (SFT) is the stage in which Video Large Language Models (
 <img src="assets/method.png" width=96%>
 </p>
 
-**Calibration** ❄️: once per VideoLLM, the frozen base model reads the text-only input of 400
-calibration items. For each adapted module, the uncentered second moment of its input is
-eigendecomposed, and the leading eigenvectors that carry a fraction ρ = 0.95 of the spectrum form the
-basis `U` of the shortcut subspace.
+**Calibration** ❄️: once per VideoLLM, the frozen base model reads the text-only input of a small
+set of calibration items. For each adapted module, the uncentered second moment of its input is
+eigendecomposed, and the leading eigenvectors that carry a fraction ρ of the spectrum form the basis
+`U` of the shortcut subspace.
 
 **Projection** 🔥: LoRA parameterizes the update as `ΔW = B A`. After initialization and after every
 optimizer step, the input factor is projected, `A ← A − (A U) Uᵀ`, so that `ΔW U = 0`. The update can
