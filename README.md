@@ -3,6 +3,7 @@
 <div align="center">
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.25776-b31b1b.svg)](https://arxiv.org/abs/2611.25776)&nbsp;
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4b44ce.svg)](https://openreview.net/forum?id=PPII4JrkqX)&nbsp;
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Paper-yellow.svg)](https://huggingface.co/papers/2611.25776)&nbsp;
 
 </div>
@@ -20,6 +21,8 @@ generalizes better with less shortcut dependency.</i>
 <br>
 
 ## 📣 Update Logs
+
+- Dec 17, 2026: 🎉 VETO has been accepted to ICLR 2027. 🎉
 
 - Nov 20, 2026: 🚀 Code released!
 
@@ -234,7 +237,7 @@ veto/
 If this project provided insights or was helpful to your research, please give us a star ⭐ and cite us using:
 
 ```bibtex
-@misc{shin2026veto,
+@misc{shin2026arxiv,
       title={Suppressing the Shortcut Hidden Behind the Gains of VideoLLM Fine-Tuning},
       author={Youngwoo Shin and Jongsuk Kim and Junmo Kim},
       year={2026},
@@ -242,6 +245,14 @@ If this project provided insights or was helpful to your research, please give u
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2611.25776},
+}
+
+@inproceedings{shin2027suppressing,
+  title={Suppressing the Shortcut Hidden Behind the Gains of Video{LLM} Fine-Tuning},
+  author={Youngwoo Shin and Jongsuk Kim and Junmo Kim},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=PPII4JrkqX}
 }
 ```
 
